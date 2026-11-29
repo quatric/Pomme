@@ -49,3 +49,11 @@ Misc:
 - Byte-swapping routines inspired from [Python's `struct` format strings](https://docs.python.org/3/library/struct.html#struct-format-strings) to convert big-endian structs to little-endian.
 - Basic keyboard/mouse input via SDL.
 
+
+
+---
+
+## Contact
+
+- Email: quatricsoftware@gmail.com
+- Discord: https://discord.gg/GDsUqK498S
